@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HM32STKNVV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HM32STKNVV');
+</script>
+<!-- 百度统计 -->
+<script>
+var _hmt = _hmt || [];
+(function(){
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?71f28761d7809372b129ffb5598d0451";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<!-- Microsoft Clarity -->
+<script>
+(function(c,l,a,r,i,t,y){
+  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "x9iflmg36h");
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="《莱恩岛》(Len's Island) 中文攻略站：新手入门、地牢战斗、农场种植、建造指南、资源采集、探索地图与全物品图鉴。">
+<meta name="keywords" content="Len's Island, 莱恩岛, 攻略, 新手, 生存, 地牢, 农场">
+<link rel="canonical" href="https://[DOMAIN]/">
+<link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/">
+<link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/">
+<link rel="alternate" hreflang="x-default" href="https://[DOMAIN]/">
+<meta property="og:title" content="莱恩岛生存指南 | Len's Island 中文攻略站">
+<meta property="og:description" content="《莱恩岛》(Len's Island) 中文攻略站：从落地第一斧到地牢深处，从一亩菜地到海景别墅，一站搞定。">
+<meta property="og:image" content="https://[DOMAIN]/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://[DOMAIN]/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="莱恩岛生存指南">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="莱恩岛生存指南 | Len's Island 中文攻略站">
+<meta name="twitter:description" content="《莱恩岛》中文攻略站：新手入门、地牢战斗、农场种植、建造指南、资源采集、全物品图鉴。">
+<meta name="twitter:image" content="https://[DOMAIN]/og-image.png">
+<meta name="robots" content="index, follow">
+<title>莱恩岛生存指南 | Len's Island 中文攻略站</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏝️</text></svg>">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/guide.css">
+</head>
+<body>
+
+<!-- Mobile Toggle -->
+<button class="mobile-nav-toggle" onclick="toggleSidebar()" aria-label="菜单">☰</button>
+<div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+<!-- ========== Sidebar ========== -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <h1><span class="logo-sq">🏝️</span>莱恩岛生存指南</h1>
+    <p>从活下去，到活得漂亮</p>
+  </div>
+
+  <div class="lang-switcher">
+    <span class="active">中文</span> | <a href="en/index.html">English</a>
+  </div>
+
+  <div class="nav-section">导航</div>
+  <a href="index.html" class="nav-item active"><span class="icon">🏠</span> 攻略总览</a>
+
+  <div class="nav-section">新手必备</div>
+  <a href="getting-started.html" class="nav-item"><span class="icon">🌱</span> 开局生存指南 <span class="nav-badge">P0</span></a>
+  <a href="resources.html" class="nav-item"><span class="icon">🪓</span> 资源采集速查 <span class="nav-badge">P0</span></a>
+
+  <div class="nav-section">进阶内容</div>
+  <a href="building.html" class="nav-item"><span class="icon">🏗️</span> 建造指南 <span class="nav-badge">P1</span></a>
+  <a href="dungeons.html" class="nav-item"><span class="icon">⚔️</span> 地牢与战斗 <span class="nav-badge">P1</span></a>
+  <a href="farming.html" class="nav-item"><span class="icon">🌾</span> 农场种植 <span class="nav-badge">P1</span></a>
+
+  <div class="nav-section">扩展</div>
+  <a href="explore.html" class="nav-item"><span class="icon">🗺️</span> 探索地图 <span class="nav-badge">P2</span></a>
+  <a href="items.html" class="nav-item"><span class="icon">📦</span> 物品图鉴 <span class="nav-badge">P2</span></a>
+
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+    <span id="theme-icon">🌙</span>
+    <span id="theme-label">暗色模式</span>
+    <span class="toggle-thumb"></span>
+  </button>
+
+  <div class="nav-footer">
+    <a href="#top">📖 关于本站</a> ·
+    <a href="#top">📋 反馈建议</a><br>
+    MVP v0.1 · 数据来源 Wiki
+  </div>
+</nav>
+
+<!-- ========== Main Content ========== -->
+<main>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h2>在 <span>莱恩岛</span> 活下去，并活得漂亮</h2>
+    <p class="tag">从落地第一斧到地牢深处，从一亩菜地到海景别墅——你的生存之路一站搞定。</p>
+    <div class="hero-btns">
+      <a href="getting-started.html" class="btn btn-primary">🪓 新手三天速通</a>
+      <a href="dungeons.html" class="btn btn-ghost">🗺️ 地牢攻略</a>
+    </div>
+    <div class="hero-stats">
+      <div class="s"><b>45+</b><small>物品图鉴</small></div>
+      <div class="s"><b>10</b><small>敌人图鉴</small></div>
+      <div class="s"><b>13</b><small>作物种类</small></div>
+      <div class="s"><b>6</b><small>探索区域</small></div>
+    </div>
+  </div>
+  <div class="lang-switch"><a href="en/index.html">English Version</a></div>
+
+  <!-- Global Search -->
+  <div class="gsearch-wrap" style="position:relative;margin-bottom:28px">
+    <div style="display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px">
+      <span>🔍</span>
+      <input type="text" id="globalSearch" placeholder="搜索物品 / 敌人 / 作物 / 区域…" autocomplete="off" style="border:0;outline:0;background:none;font-size:15px;flex:1;color:var(--ink);font-family:inherit">
+      <span style="font-size:11px;background:var(--sand);color:var(--ink-soft);padding:2px 6px;border-radius:4px">/</span>
+    </div>
+    <div class="search-results" id="searchResults" style="position:absolute;top:calc(100%+8px);left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);max-height:400px;overflow-y:auto;z-index:200;display:none"></div>
+  </div>
+
+  <!-- Quick Access -->
+  <div class="quick">
+    <a href="getting-started.html" class="qcard"><div class="ico">🌱</div><h3>新手入门</h3><p>前三天生存时间线，优先级一目了然</p></a>
+    <a href="dungeons.html" class="qcard"><div class="ico">⚔️</div><h3>地牢战斗</h3><p>虚空生物与地牢机制</p></a>
+    <a href="farming.html" class="qcard"><div class="ico">🌾</div><h3>农场种植</h3><p>13种真实作物与NPC种子来源</p></a>
+  </div>
+
+  <!-- Directory -->
+  <div class="section">
+    <h2 class="section-title">📚 攻略目录</h2>
+
+    <a href="getting-started.html" class="card-link">
+      <div class="card card-clickable card-p0">
+        <h3>🌱 开局生存指南 <span class="tagline" style="background:var(--sun);color:#fff;margin-left:8px">P0</span></h3>
+        <p>落岛前7天生存时间线：Day1采集进食 → Day2工具庇护所 → Day3矿洞农田 → Day4-7站稳脚跟</p>
+        <p class="card-read-time">📖 4 张卡片 · 阅读约 5 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="resources.html" class="card-link">
+      <div class="card card-clickable card-p0">
+        <h3>🪓 资源采集速查 <span class="tagline" style="background:var(--sun);color:#fff;margin-left:8px">P0</span></h3>
+        <p>15种材料从哪来、用什么工具、稀有度对照。支持按工具类型筛选，建造党最爱。</p>
+        <p class="card-read-time">📖 15 张卡片 · 阅读约 4 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="building.html" class="card-link">
+      <div class="card card-clickable card-p1">
+        <h3>🏗️ 建造指南 <span class="tagline" style="background:var(--ocean);color:#fff;margin-left:8px">P1</span></h3>
+        <p>分区规划 · 材料进阶路线（木→石→华丽→宝塔）· 承重结构 · 城镇系统 · 建材计算器</p>
+        <p class="card-read-time">📖 4 张卡片 + 计算器 · 阅读约 6 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="dungeons.html" class="card-link">
+      <div class="card card-clickable card-p1">
+        <h3>⚔️ 地牢与战斗 <span class="tagline" style="background:var(--ocean);color:#fff;margin-left:8px">P1</span></h3>
+        <p>四岛地牢总览 · 10种虚空敌人图鉴 · 战前准备清单 · 诅咒地牢机制 · 战斗技巧</p>
+        <p class="card-read-time">📖 4 座地牢 + 10 个敌人 · 阅读约 7 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="farming.html" class="card-link">
+      <div class="card card-clickable card-p1">
+        <h3>🌾 农场种植 <span class="tagline" style="background:var(--ocean);color:#fff;margin-left:8px">P1</span></h3>
+        <p>13种官方作物完整数据表 · NPC种子来源 · 批发售价 · 交互式收益计算器</p>
+        <p class="card-read-time">📖 完整数据表 + 计算器 · 阅读约 5 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="explore.html" class="card-link">
+      <div class="card card-clickable card-p2">
+        <h3>🗺️ 探索地图 <span class="tagline" style="background:#8e44ad;color:#fff;margin-left:8px">P2</span></h3>
+        <p>6大区域详解：Bridgewater起始岛 · Shavar沙漠岛 · Taragon · Emei终局岛 · 地下矿洞 · 海域</p>
+        <p class="card-read-time">📖 6 张卡片 · 阅读约 4 分钟 →</p>
+      </div>
+    </a>
+
+    <a href="items.html" class="card-link">
+      <div class="card card-clickable card-p2">
+        <h3>📦 全物品图鉴 <span class="tagline" style="background:#8e44ad;color:#fff;margin-left:8px">P2</span></h3>
+        <p>45+物品：材料 · 食物 · 烹饪成品 · 工具武器 · 药水。点击查看来源/用途/掉落关联</p>
+        <p class="card-read-time">📖 45+ 物品 · 带 localStorage 完成度追踪 →</p>
+      </div>
+    </a>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-strip">
+    <h3>📖 攻略持续更新中</h3>
+    <p>本站内容由玩家社区整理，数据来源官方 Wiki（lensisland.wiki.gg），陪你从落岛第一天走到通关。</p>
+    <a href="getting-started.html" class="btn btn-primary">回到顶部攻略 ↑</a>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" onclick="scrollToTop()" aria-label="回到顶部">↑</button>
+</main>
+
+<script>
+window.PAGE_LANG = 'zh';
+window.SEARCH_DATA = [
+  {type:"页面",name:"开局生存指南",emoji:"🌱",desc:"新手7天时间线 · 落岛前三天行动清单",target:"getting-started.html",data:""},
+  {type:"页面",name:"资源采集速查",emoji:"🪓",desc:"15种材料 · 工具类型筛选 · 稀有度对照",target:"resources.html",data:""},
+  {type:"页面",name:"建造指南",emoji:"🏗️",desc:"分区规划 · 材料进阶 · 建材计算器",target:"building.html",data:""},
+  {type:"页面",name:"地牢与战斗",emoji:"⚔️",desc:"四岛地牢 · 10种敌人 · 诅咒模式",target:"dungeons.html",data:""},
+  {type:"页面",name:"农场种植",emoji:"🌾",desc:"13种作物数据表 · 收益计算器",target:"farming.html",data:""},
+  {type:"页面",name:"探索地图",emoji:"🗺️",desc:"6大区域 · Bridgewater·Shavar·Taragon·Emei",target:"explore.html",data:""},
+  {type:"页面",name:"物品图鉴",emoji:"📦",desc:"45+物品 · 来源/用途/掉落关联",target:"items.html",data:""}
+];
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
