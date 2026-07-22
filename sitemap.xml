@@ -3,27 +3,27 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- 中文首页 -->
   <url>
-    <loc>https://[DOMAIN]/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://[DOMAIN]/"/>
+    <loc>https://lens.yxhtl.com/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lens.yxhtl.com/"/>
     <priority>1.0</priority>
   </url>
   <!-- 中文内容页 -->
-  <url><loc>https://[DOMAIN]/getting-started.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/getting-started.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/getting-started.html"/><priority>0.9</priority></url>
-  <url><loc>https://[DOMAIN]/resources.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/resources.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/resources.html"/><priority>0.8</priority></url>
-  <url><loc>https://[DOMAIN]/building.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/building.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/building.html"/><priority>0.8</priority></url>
-  <url><loc>https://[DOMAIN]/dungeons.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/dungeons.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/dungeons.html"/><priority>0.9</priority></url>
-  <url><loc>https://[DOMAIN]/farming.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/farming.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/farming.html"/><priority>0.8</priority></url>
-  <url><loc>https://[DOMAIN]/explore.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/explore.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/explore.html"/><priority>0.7</priority></url>
-  <url><loc>https://[DOMAIN]/items.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/items.html"/><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/items.html"/><priority>0.7</priority></url>
+  <url><loc>https://lens.yxhtl.com/getting-started.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/getting-started.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/getting-started.html"/><priority>0.9</priority></url>
+  <url><loc>https://lens.yxhtl.com/resources.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/resources.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/resources.html"/><priority>0.8</priority></url>
+  <url><loc>https://lens.yxhtl.com/building.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/building.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/building.html"/><priority>0.8</priority></url>
+  <url><loc>https://lens.yxhtl.com/dungeons.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/dungeons.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/dungeons.html"/><priority>0.9</priority></url>
+  <url><loc>https://lens.yxhtl.com/farming.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/farming.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/farming.html"/><priority>0.8</priority></url>
+  <url><loc>https://lens.yxhtl.com/explore.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/explore.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/explore.html"/><priority>0.7</priority></url>
+  <url><loc>https://lens.yxhtl.com/items.html</loc><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/items.html"/><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/items.html"/><priority>0.7</priority></url>
   <!-- 英文内容页 -->
-  <url><loc>https://[DOMAIN]/en/</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://[DOMAIN]/"/><priority>0.9</priority></url>
-  <url><loc>https://[DOMAIN]/en/getting-started.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/getting-started.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/getting-started.html"/><priority>0.8</priority></url>
-  <url><loc>https://[DOMAIN]/en/resources.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/resources.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/resources.html"/><priority>0.7</priority></url>
-  <url><loc>https://[DOMAIN]/en/building.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/building.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/building.html"/><priority>0.7</priority></url>
-  <url><loc>https://[DOMAIN]/en/dungeons.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/dungeons.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/dungeons.html"/><priority>0.8</priority></url>
-  <url><loc>https://[DOMAIN]/en/farming.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/farming.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/farming.html"/><priority>0.7</priority></url>
-  <url><loc>https://[DOMAIN]/en/explore.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/explore.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/explore.html"/><priority>0.6</priority></url>
-  <url><loc>https://[DOMAIN]/en/items.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/en/items.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://[DOMAIN]/items.html"/><priority>0.6</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lens.yxhtl.com/"/><priority>0.9</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/getting-started.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/getting-started.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/getting-started.html"/><priority>0.8</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/resources.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/resources.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/resources.html"/><priority>0.7</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/building.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/building.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/building.html"/><priority>0.7</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/dungeons.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/dungeons.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/dungeons.html"/><priority>0.8</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/farming.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/farming.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/farming.html"/><priority>0.7</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/explore.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/explore.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/explore.html"/><priority>0.6</priority></url>
+  <url><loc>https://lens.yxhtl.com/en/items.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lens.yxhtl.com/en/items.html"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://lens.yxhtl.com/items.html"/><priority>0.6</priority></url>
 </urlset>
