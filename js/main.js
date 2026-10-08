@@ -44,30 +44,32 @@
 
   /* ========== Search (page-level) ========== */
   window.doSearch = function(){
-    var q = (document.getElementById('search-input').value || '').trim().toLowerCase();
+    var input = document.getElementById('search-input');
+    var q = (input ? input.value : '').trim().toLowerCase();
     var clearBtn = document.getElementById('search-clear');
     var noResults = document.getElementById('no-results');
-    var allCards = document.querySelectorAll('.card');
+    var allCards = document.querySelectorAll('.res-card, #codexGallery .item, .card');
+    var toolChip = document.querySelector('#resChips .chip.active');
+    var categoryChip = document.querySelector('#codexChips .chip.active');
     var totalVisible = 0;
 
     if(clearBtn) clearBtn.classList.toggle('visible', q.length > 0);
 
-    if(!q){
-      allCards.forEach(function(c){ c.classList.remove('hidden'); });
-      document.querySelectorAll('.search-highlight').forEach(function(h){ h.replaceWith(h.textContent); });
-      if(noResults) noResults.classList.remove('visible');
-      return;
-    }
-
     allCards.forEach(function(card){
+      card.querySelectorAll('.search-highlight').forEach(function(h){ h.replaceWith(h.textContent); });
       var text = card.textContent.toLowerCase();
-      if(text.includes(q)){
-        card.classList.remove('hidden');
+      var item = window.CODEX_ITEMS && window.CODEX_ITEMS[card.dataset.item];
+      if(item){
+        text += ' ' + [item.n, item.n_en, item.src, item.src_en, item.use, item.use_en, item.drop, item.drop_en].join(' ').toLowerCase();
+      }
+      var matchesTool = !toolChip || !card.classList.contains('res-card') || toolChip.dataset.rtool === '全部' || toolChip.dataset.rtool === 'All' || (card.dataset.tools || '').indexOf(toolChip.dataset.rtool) !== -1;
+      var matchesCategory = !categoryChip || !card.classList.contains('item') || categoryChip.dataset.cat === '全部' || categoryChip.dataset.cat === 'All' || card.dataset.cat === categoryChip.dataset.cat;
+      var matches = text.includes(q) && matchesTool && matchesCategory;
+      card.classList.remove('hidden');
+      card.style.display = matches ? '' : 'none';
+      if(matches){
         totalVisible++;
-        highlightInCard(card, q);
-      } else {
-        card.classList.add('hidden');
-        card.querySelectorAll('.search-highlight').forEach(function(h){ h.replaceWith(h.textContent); });
+        if(q) highlightInCard(card, q);
       }
     });
 
@@ -163,8 +165,12 @@
       gsResults.classList.remove('show');
       gsInput.value = '';
       if(itemId && window.openModal) window.openModal(itemId);
-      var el = document.querySelector(target);
-      if(el) el.scrollIntoView({ behavior: 'smooth' });
+      if(target.charAt(0) === '#'){
+        var el = document.querySelector(target);
+        if(el) el.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        window.location.href = target;
+      }
     });
     document.addEventListener('click', function(e){
       if(!e.target.closest('.gsearch-wrap')) gsResults.classList.remove('show');
@@ -245,10 +251,7 @@
         if(e.target.classList.contains('chip')){
           resChips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
           e.target.classList.add('active');
-          var tool = e.target.dataset.rtool;
-          document.querySelectorAll('.res-card').forEach(function(card){
-            card.style.display = (tool === '全部' || card.dataset.tools.indexOf(tool) !== -1) ? '' : 'none';
-          });
+          window.doSearch();
         }
       });
     }
@@ -259,10 +262,7 @@
         if(e.target.classList.contains('chip')){
           codexChips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
           e.target.classList.add('active');
-          var cat = e.target.dataset.cat;
-          document.querySelectorAll('#codexGallery .item').forEach(function(el){
-            el.style.display = (cat === '全部' || el.dataset.cat === cat) ? '' : 'none';
-          });
+          window.doSearch();
         }
       });
     }

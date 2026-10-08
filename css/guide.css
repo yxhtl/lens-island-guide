@@ -254,6 +254,15 @@ body.dark .calc-result .rline b { color: var(--ink); }
 body.dark .calc-result .rline .neg { color: #e86060; }
 
 /* ========== Search ========== */
+.search-results { display: none; }
+.search-results.show { display: block; }
+.sr-group-title, .sr-empty { padding: 12px 16px; color: var(--ink-soft); font-size: 0.82rem; }
+.sr-item { display: flex; align-items: center; gap: 10px; padding: 12px 16px; cursor: pointer; }
+.sr-item:hover { background: var(--sand); }
+.sr-item .info { flex: 1; min-width: 0; }
+.sr-item .info b, .sr-item .info small { display: block; }
+.sr-item .info small { color: var(--ink-soft); font-size: 0.8rem; }
+.sr-item .badge { color: var(--ink-soft); font-size: 0.75rem; flex-shrink: 0; }
 .search-wrap { position: relative; margin-bottom: 28px; }
 .search-wrap input { width: 100%; padding: 11px 14px 11px 40px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--ink); font-size: 0.93rem; font-family: inherit; }
 .search-wrap input:focus { outline: none; border-color: var(--ocean); box-shadow: 0 0 0 3px rgba(13,115,119,.12); }

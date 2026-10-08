@@ -2,12 +2,17 @@
 <html lang="zh-CN">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2R24ERWGLY"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-2R24ERWGLY');
+  if (location.hostname === "lens.yxhtl.com") {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-2R24ERWGLY');
+    var analyticsScript = document.createElement('script');
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-2R24ERWGLY';
+    document.head.appendChild(analyticsScript);
+  }
 </script>
 <!-- 百度统计 -->
 <script>
@@ -126,7 +131,7 @@ var _hmt = _hmt || [];
       <input type="text" id="globalSearch" placeholder="搜索物品 / 敌人 / 作物 / 区域…" autocomplete="off" style="border:0;outline:0;background:none;font-size:15px;flex:1;color:var(--ink);font-family:inherit">
       <span style="font-size:11px;background:var(--sand);color:var(--ink-soft);padding:2px 6px;border-radius:4px">/</span>
     </div>
-    <div class="search-results" id="searchResults" style="position:absolute;top:calc(100%+8px);left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);max-height:400px;overflow-y:auto;z-index:200;display:none"></div>
+    <div class="search-results" id="searchResults" style="position:absolute;top:calc(100%+8px);left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);max-height:400px;overflow-y:auto;z-index:200"></div>
   </div>
 
   <!-- Quick Access -->
